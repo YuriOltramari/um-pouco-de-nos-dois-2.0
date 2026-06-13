@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Um pouco de nós dois ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Canvas para estrelas animadas -->
+  <canvas id="starCanvas"></canvas>
+
+  <!-- Corações flutuantes -->
+  <div id="heartsContainer"></div>
+
+  <!-- ===================== TELA INICIAL ===================== -->
+  <div id="splashScreen">
+    <div class="splash-content">
+      <h1 class="splash-title">Um pouco de nós dois ❤️</h1>
+      <p class="splash-subtitle">Preparei algo especial para você fofinha &lt;3</p>
+      <button id="enterBtn" class="heart-btn" onclick="enterSite()">
+        <span class="heart-icon">❤️</span>
+        <span class="btn-text">Clique para entrar em nós dois</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================== SITE PRINCIPAL ===================== -->
+  <div id="mainSite" class="hidden">
+
+    <!-- NAVEGAÇÃO -->
+    <nav id="navbar">
+      <div class="nav-logo">❤️ Nós dois</div>
+      <div class="nav-links">
+        <a href="#section-love">Te amo</a>
+        <a href="#section-moments">Momentos</a>
+        <a href="#section-letter">Carta</a>
+        <a href="#section-surprise">Surpresa</a>
+        <a href="#section-counter">Contador</a>
+      </div>
+    </nav>
+
+    <!-- ===================== SEÇÃO 2 - MOTIVOS ===================== -->
+    <section id="section-love" class="section fade-section">
+      <div class="container">
+        <div class="glass-card">
+          <h2 class="section-title">Por que eu te amo</h2>
+          <p class="section-intro">
+            Existem milhares de motivos para eu te amar, mas separei alguns dos que fazem meu coração bater mais forte todos os dias.
+          </p>
+          <div id="reasonsContainer">
+            <button id="reasonBtn" class="reason-btn" onclick="revealReason()">
+              💌 Clique para descobrir um motivo
+            </button>
+            <div id="reasonsList"></div>
+            <div id="finalLoveMsg" class="final-love-msg hidden">
+              <p>"Mas, acima de tudo...</p>
+              <p class="highlight">Eu te amo simplesmente por ser você."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 3 - MOMENTOS ===================== -->
+    <section id="section-moments" class="section fade-section">
+      <div class="container">
+        <h2 class="section-title">📸 Nossos Momentos</h2>
+        <p class="section-intro">
+          Algumas das minhas fotos favoritas.<br />
+          Porque toda vez que eu olho para elas, eu lembro do quanto sou feliz ao seu lado.
+        </p>
+        <div class="gallery">
+          <div class="gallery-item glass-card">
+            <div class="photo-wrapper">
+              <img src="nos1.png" alt="Nosso momento 1" onerror="this.parentElement.innerHTML='<div class=\'photo-placeholder\'>📷</div>'" />
+            </div>
+            <p class="photo-caption">"A primeira de muitas lembranças que vou guardar para sempre."</p>
+          </div>
+          <div class="gallery-item glass-card">
+            <div class="photo-wrapper">
+              <img src="nos2.png" alt="Nosso momento 2" onerror="this.parentElement.innerHTML='<div class=\'photo-placeholder\'>📷</div>'" />
+            </div>
+            <p class="photo-caption">"Eu, você e mais um integrante especial da família. 🐱"</p>
+          </div>
+          <div class="gallery-item glass-card">
+            <div class="photo-wrapper">
+              <img src="nos3.png" alt="Nosso momento 3" onerror="this.parentElement.innerHTML='<div class=\'photo-placeholder\'>📷</div>'" />
+            </div>
+            <p class="photo-caption">"Meu lugar favorito sempre será ao seu lado."</p>
+          </div>
+        </div>
+        <p class="gallery-footer">
+          "Cada foto guarda uma lembrança.<br />
+          E eu mal posso esperar para encher essa galeria com muitas outras ao seu lado."
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 4 - CARTA ===================== -->
+    <section id="section-letter" class="section fade-section">
+      <div class="container">
+        <div class="glass-card letter-card">
+          <h2 class="section-title">💌 Nossa Carta</h2>
+          <p class="letter-intro">
+            "Toda história de amor tem um começo.<br />
+            E essa é a nossa."
+          </p>
+          <div class="letter-body">
+            <p>No dia 04/10/2025, fui chamado para jogar em um servidor de FiveM chamado FiveZ. Entrei sem expectativa nenhuma e, por isso, coloquei um nome bem estranho no meu personagem: Encaixaxota. Pois é... realmente era um nome horrível. Mas, graças a ele, eu conheci o amor da minha vida.</p>
+            <p>Quando cheguei lá, conheci quatro pessoas: o PH, meu eterno "cu"; a minha irmã; um rato meio estranho; e uma mulher maravilhosa chamada Juba (e olha que eu quase nem usei esse nome para te chamar kkkkk). Você era diferente. Diferente no jeito de se vestir, de falar, de agir. Você simplesmente era você, do seu próprio jeito.</p>
+            <p>Com o passar do tempo, fui me aproximando. Você sempre aparecia pedindo para eu construir a base, e eu reclamava porque você ria toda vez. Foram poucos dias, mas foram dias muito divertidos. Até que um dia entrei no Discord. Com vergonha, mas entrei. E foi ali que começamos a conversar mais. Jogamos Minecraft, construindo um milhão de casas kkkkk, além de vários outros jogos. Eu me lembro de cada conversa, cada risada e até das discussões também kkkkk.</p>
+            <p>Lembro que você dizia que eu demoraria um ano e seis meses para te ver pessoalmente. Mas eu batia o pé e dizia que seria antes. Você duvidava. Foi então que, depois de uma "brincadeira" em um domingo de manhã, marcamos de nos encontrar. Você achava que eu não iria aceitar, mas eu aceitei na hora. Mesmo sem dinheiro, corri atrás e consegui um jeito de ir te ver, porque era o que eu mais queria.</p>
+            <p>Nos encontramos no Parque Cachoeira. Foi um dia maravilhoso, apesar dos pequenos problemas. Nenhum dos dois tinha dormido direito, meu celular ficou sem bateria, e encontrar você foi uma verdadeira aventura kkkkk. Mas quando finalmente te vi, tive certeza de uma coisa: eu tinha encontrado a pessoa certa.</p>
+            <p>Foi um dia incrível. Muito engraçado ver a gente desbravando a floresta kkkkk. Meu coração acelerava a cada risada sua, a cada olhar que eu te dava, a cada momento em que nossas mãos se encontravam. Mas, infelizmente, uma hora eu precisei ir embora. Antes disso, passamos em uma tapiocaria, tomamos sorvete e você ficou analisando a minha mão kkkkk. Ficamos ali, olhando um para o outro, de mãos dadas.</p>
+            <p>Depois fomos para o ponto de ônibus. Fiquei abraçado com você (eu sei, sou bem grudento). Eu queria muito te beijar, mas estava com medo de você não gostar kkkkk. Então você me chamou para ir à sua casa na quinta-feira. Passamos o dia inteiro assistindo filmes e séries, fazendo coisas simples juntos. Acabei dormindo na sua casa e foi lá que demos nosso primeiro beijo. Eu nunca vou esquecer aquele momento.</p>
+            <p>Foram meses querendo estar ao seu lado, querendo viver tudo aquilo com você. E quando finalmente aconteceu, eu fui uma das pessoas mais felizes do mundo. Muitas coisas engraçadas aconteceram naquele dia. Muitas piadas, muitas brincadeiras. Eu lembro que, depois de nos beijarmos, você saiu correndo para a cozinha para contar para sua mãe que eu tinha te beijado kkkkk. Eu fiquei em choque e tentei desmentir, mas não deu muito certo. No final, acabei confirmando tudo mesmo.</p>
+            <p>Muitas coisas aconteceram depois disso. Algumas boas, outras nem tanto. Mas não estou aqui para falar dos momentos ruins. Eles fazem parte da nossa história, querendo ou não. Hoje eu prefiro lembrar de tudo aquilo que nos fez chegar até aqui. E hoje estamos muito melhores.</p>
+            <p>No domingo, dia 07, você me chamou para ir à sua casa no dia seguinte. Eu nem pensei duas vezes, simplesmente aceitei. Porque isso significa muito para mim. Quando cheguei em Araucária, fiquei andando pelas ruas procurando flores para te dar. Enquanto isso, você me perguntava várias vezes se eu já estava chegando. Quando finalmente te vi, entreguei as flores. Não eram exatamente as que eu queria te dar, mas eram as que eu consegui naquele momento, e foram dadas de coração.</p>
+            <p>Dessa vez, fiquei mais de um dia com você. Muitas coisas aconteceram, e eu amei cada segundo. Foram momentos de qualidade, momentos felizes, momentos que vou guardar comigo para sempre.</p>
+            <p>E sabe de uma coisa? Eu tenho certeza de que isso é apenas o começo. Ainda teremos muitos momentos como esses, muitas risadas, muitas histórias e muitas lembranças para criar. Porque, acima de tudo, o que eu mais quero é continuar vivendo tudo isso ao seu lado.</p>
+          </div>
+          <p class="letter-end">
+            "E desde aquele dia...<br />
+            <span class="highlight">Nunca mais paramos de escrever essa história. ❤️</span>"
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 5 - SURPRESA ===================== -->
+    <section id="section-surprise" class="section fade-section">
+      <div class="container">
+        <div class="glass-card">
+          <h2 class="section-title">❤️ Surpresa Final</h2>
+          <p class="section-intro">
+            "Ainda não acabou...<br />
+            Antes de terminar, tem mais uma coisa que eu quero te perguntar."
+          </p>
+          <div id="surpriseContent">
+            <button id="surpriseBtn" class="surprise-btn" onclick="revealSurprise()">
+              ❤️ Uma última coisa...
+            </button>
+            <div id="surpriseReveal" class="hidden">
+              <p class="surprise-question">"Você aceita continuar criando memórias comigo?"</p>
+              <p class="surprise-answer">
+                "Porque todas as minhas lembranças favoritas têm você nelas.<br />
+                <span class="highlight">E eu quero que as próximas também tenham. ❤️</span>"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 6 - CONTADOR ===================== -->
+    <section id="section-counter" class="section fade-section">
+      <div class="container">
+        <div class="glass-card counter-card">
+          <h2 class="section-title">⏳ Há quanto tempo estamos escrevendo nossa história?</h2>
+          <div class="counter-display">
+            <div class="counter-item">
+              <span id="countYears" class="counter-number">0</span>
+              <span class="counter-label">Anos</span>
+            </div>
+            <div class="counter-separator">❤️</div>
+            <div class="counter-item">
+              <span id="countMonths" class="counter-number">0</span>
+              <span class="counter-label">Meses</span>
+            </div>
+            <div class="counter-separator">❤️</div>
+            <div class="counter-item">
+              <span id="countDays" class="counter-number">0</span>
+              <span class="counter-label">Dias</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 7 - ENCERRAMENTO ===================== -->
+    <section id="section-closing" class="section fade-section">
+      <div class="container">
+        <div class="glass-card closing-card">
+          <div class="closing-text">
+            <p>"Obrigado por fazer parte da minha história.</p>
+            <p>E, principalmente, obrigado por me deixar fazer parte da sua. ❤️</p>
+            <p>Desde aquele dia em que entrei em um servidor sem expectativa nenhuma, eu jamais poderia imaginar que encontraria alguém tão especial.</p>
+            <p>Você transformou momentos simples em lembranças inesquecíveis, conversas comuns em momentos que guardo com carinho e dias normais em alguns dos melhores dias da minha vida.</p>
+            <p>Cada risada sua, cada abraço, cada olhar e cada momento ao seu lado se tornou uma parte de mim.</p>
+            <p>E se existe algo que eu tenho certeza hoje, é que não quero guardar apenas as lembranças que já criamos.</p>
+            <p>Quero continuar criando novas.</p>
+            <p>Quero continuar segurando a sua mão nos dias bons e nos dias difíceis.</p>
+            <p>Quero continuar ouvindo suas histórias, rindo das suas piadas e construindo memórias ao seu lado.</p>
+            <p>Porque, no fim de tudo, não são os lugares que tornam os momentos especiais.</p>
+            <p class="highlight">É você.</p>
+            <p>Você foi a melhor surpresa que a vida poderia ter me dado.</p>
+            <p>E enquanto você me permitir, eu continuarei ao lado de você.</p>
+            <p class="closing-poem">Hoje.<br />Amanhã.<br />E em todos os dias que vierem depois.</p>
+            <p class="highlight big-love">Eu te amo, fofinha. ❤️"</p>
+          </div>
+          <div class="signature">
+            <p>"Com amor,</p>
+            <p>O rapaz que entrou em um servidor de FiveM com um nome horrível...</p>
+            <p class="highlight">E encontrou o amor da vida dele. ❤️</p>
+            <p class="sig-name">Yuyu ❤️"</p>
+          </div>
+          <p class="forever-text">"Para sempre será pouco tempo ao seu lado."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 8 - ÚLTIMA PÁGINA ===================== -->
+    <section id="section-final" class="section fade-section">
+      <div class="container">
+        <div class="glass-card final-card">
+          <h2 class="section-title">❤️ Uma última pergunta...</h2>
+          <p class="section-intro">
+            "Depois de tudo que vivemos até aqui...<br />
+            Você aceita continuar criando memórias comigo?"
+          </p>
+          <div id="finalContent">
+            <button id="finalBtn" class="final-btn" onclick="acceptFinal()">
+              ❤️ Eu aceito ❤️
+            </button>
+            <div id="finalReveal" class="hidden">
+              <div class="final-message">
+                <p class="highlight">❤️ Você aceitou ❤️</p>
+                <p>Então vamos continuar criando memórias juntos.</p>
+                <p>
+                  Quero mais viagens,<br />
+                  mais abraços,<br />
+                  mais risadas,<br />
+                  mais Minecraft,<br />
+                  mais filmes,<br />
+                  mais flores,<br />
+                  mais domingos inesperados<br />
+                  e mais momentos ao seu lado.
+                </p>
+                <p>Porque todas as minhas lembranças favoritas têm você nelas.</p>
+                <p class="highlight">E eu quero que as próximas também tenham.</p>
+                <p class="sig-name">Yuyu ❤️</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <p>Feito com amor por Yuyu ❤️</p>
+    </footer>
+
+  </div><!-- fim #mainSite -->
+
+  <!-- Áudio -->
+  <audio id="bgMusic" loop>
+    <source src="saudade.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
